@@ -1,0 +1,6 @@
+{
+  "name": "Lilly's Garden",
+  "description": "An interactive 3D flower valley and personalized night garden experience for Lilly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
